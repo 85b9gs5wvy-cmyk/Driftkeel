@@ -12,6 +12,8 @@
 - File 7A: a town in every new zone with houses to enter, ten people with daily routines, shops, reputation, town jobs, raids to defend against, a dock, two cabins, and travellers on the paths
 - File 7B: animals that hunt, herd, drink, sleep and raise young, three new animals, tracks, campfires at night, birds that scatter, and 22 more encounters
 
+- Bug fixes: chat names, hiring a captain as the friend, second ship spot, shared loot, town raids when apart, shop prices, encounters that never ended, ship buttons over the flask button, and more
+
 ## Optional, if you want them
 
 - A second look at the graphics
