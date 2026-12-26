@@ -1,9 +1,10 @@
 # Roadmap
 
-## Next: a balance pass
+## Next: a finer home
 
-- A full play-through from the first beach to starmetal, tuning costs, difficulty and pacing
+- More buildings and furniture
 
-## Then
+## After that
 
-- More animals, creatures and places to find in the outer zones
+- A second look at the graphics
+- Tunnels, if wanted

@@ -1,6 +1,6 @@
 /* Keeps a copy of the game so it opens with no internet. Online, the newest version always wins. */
 const KEEP = 'driftkeel', FILES = ['./', 'index.html', 'manifest.json', 'icon.png'];
-self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(KEEP).then(c => c.addAll(FILES))); });
+self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(KEEP).then(c => Promise.all(FILES.map(f => c.add(f).catch(() => {}))))); });
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
