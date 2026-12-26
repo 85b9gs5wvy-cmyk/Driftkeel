@@ -1,10 +1,9 @@
 # Roadmap
 
-## Next: a finer home
+## Next
 
-- More buildings and furniture
+- A second look at the graphics: light, water, sky, faces and detail
 
 ## After that
 
-- A second look at the graphics
 - Tunnels, if wanted
