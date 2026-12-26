@@ -1,20 +1,16 @@
 # Driftkeel
 
+[![▶ PLAY NOW](https://img.shields.io/badge/▶_PLAY_NOW-Driftkeel-2ea44f?style=for-the-badge)](https://85b9gs5wvy-cmyk.github.io/Driftkeel/)
+
 An original low-poly island survival and crafting game that runs in a web browser. Wash ashore, build a life, and sail into a world that keeps going.
 
 ![Islander camps](screenshots/camps.jpg)
 
 ## Play
 
-Open `index.html` in a current browser that supports WebGL 2. There is nothing to install, and it works offline.
+**[▶ Play Driftkeel in your browser](https://85b9gs5wvy-cmyk.github.io/Driftkeel/)**
 
-To play it as a website, turn on GitHub Pages for this repository:
-
-1. Open **Settings**, then **Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Pick the `main` branch and the `/ (root)` folder, then **Save**.
-
-After a few minutes, GitHub shows the link on that same page.
+Open the link above, or open `index.html` locally in a browser that supports WebGL 2. There is nothing to install, and it works offline.
 
 ### Full screen on an iPhone
 
