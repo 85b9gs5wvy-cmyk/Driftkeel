@@ -1,0 +1,3 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Driftkeel server</title>
+<body style="font:17px/1.5 system-ui;max-width:32em;margin:3em auto;padding:0 1.2em;background:#fff4d8;color:#23323a"><h1>Driftkeel server</h1><p id="s">Checking.</p><p>Copy this page's address and paste it into the game, under Play with a friend.</p>
+<script>fetch('/hello').then(r=>r.json()).then(j=>{if(!j.driftkeel)throw 0;s.textContent='The server is working.'}).catch(()=>{s.textContent='The page is here, but the server is not running. Check the deploy log in Netlify.'})</script></body></html>
