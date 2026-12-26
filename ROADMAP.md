@@ -14,14 +14,20 @@
 
 - Bug fixes: chat names, hiring a captain as the friend, second ship spot, shared loot, town raids when apart, shop prices, encounters that never ended, ship buttons over the flask button, and more
 
+- A separate character for each friend's world, saved on your phone with a backup in theirs, and nine more bug fixes
+- The flagship: 15 x 50 metres, three lower decks, two gun decks, a captain's cabin, four masts, 32 cannons, room for 9 crew and for the buggy and rigs
+- Ship extras: fires on board, ship pumps, chain, grape and fire shot, harpoons, ship names on the stern, and six wanted captains whose prizes help both players
+- More places, batch one: the Glasshouse Gardens, the Pagoda of Four Bells, Broken Keel Shipyard and the Theatre of the Open Sky, in new worlds and zones you have not visited yet
+
+## Next
+
+- Four more big places (the second batch of eight)
+- Five more dungeons
+
 ## Optional, if you want them
 
 - A second look at the graphics
-- The flagship, 15 x 50 metres
-- Fire, pumps, weak points and different kinds of shot
-- Legendary captains
-- Sail types, cargo weight, harpoons, a towed rowboat, ship names, levels and shanties
-- Eight more big sites and five more dungeons
+- Sail types, cargo weight, a towed rowboat, levels and shanties
 - Walls and decks that can be damaged, as a setting
 - Tunnels
 
