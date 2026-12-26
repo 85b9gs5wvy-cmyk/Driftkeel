@@ -18,6 +18,8 @@
 - The flagship: 15 x 50 metres, three lower decks, two gun decks, a captain's cabin, four masts, 32 cannons, room for 9 crew and for the buggy and rigs
 - Ship extras: fires on board, ship pumps, chain, grape and fire shot, harpoons, ship names on the stern, and six wanted captains whose prizes help both players
 - More places, batch one: the Glasshouse Gardens, the Pagoda of Four Bells, Broken Keel Shipyard and the Theatre of the Open Sky, in new worlds and zones you have not visited yet
+- Eleven more bug fixes: crew reach every deck, characters stay with their own world, ship storage is safe when a friend dies, big places unlock from further away, and shared rewards
+- A crew window that shows where everyone is and what they are doing, and up to four crew who guard your base
 
 ## Next
 
